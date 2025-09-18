@@ -1,5 +1,5 @@
 import React from 'react'
-import Herosec from '../Components/herosec'
+import Herosec from '../Components/Herosec'
 import Product from '../Pages/Product'
 import Team from '../Pages/Team'
 import About from '../Pages/About'
